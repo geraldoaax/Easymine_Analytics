@@ -1,0 +1,72 @@
+@import '~antd/../../src/variables.less';
+
+@input-base-height: 35px;
+@input-base-border-radius: 8px;
+
+.Picker {
+  border-radius: @input-base-border-radius;
+  height: @input-base-height;
+  background-color: #232333;
+
+  span {
+    color: #44d1dd;
+  }
+}
+
+.Button {
+  background-color: #2c2e41;
+  border-color: #232333;
+  border-radius: 4px;
+  height: 35px;
+  color: #7a85a1;
+
+  span > * {
+    color: #44d1dd;
+  }
+}
+
+.Margin > * {
+  margin: 0px;
+}
+
+.Type > * {
+  margin: 0px;
+  max-width: 150px;
+}
+
+
+.Toolbar {
+  border-right: #232333 solid 1px;
+  min-width: 40px;
+  margin-right: 5px;
+  margin-left: -10px;
+  flex-direction: column;
+  display: flex;
+}
+
+.Selectors {
+  flex-direction: row;
+  flex: 1;
+  display: flex;
+}
+
+
+.Equipment > * {
+  margin: 5px;
+  text-align: left;
+  width: 200px;
+  max-width: 200px;
+}
+
+@media (max-width: 1200px) {
+  .Equipment {
+    margin: 5px;
+    width: 200px;
+    max-width: 200px;
+  }
+}
+
+.Collapse > * {
+  width: 95%;
+  margin-top: 0px;
+}

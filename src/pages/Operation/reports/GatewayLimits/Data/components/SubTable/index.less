@@ -1,0 +1,22 @@
+@import '~antd/../../src/variables.less';
+
+.div > * {
+  // box-shadow: @shadow-1-down;
+  // background-color: @bgSecondColor;
+}
+
+.historicText {
+  font-family: 'roboto', sans-serif monospace;
+  font-size: medium;
+  color: @text-color;
+
+}
+
+@media screen and (max-width: @screen-xs) {
+  .div {
+    width: 100% !important;
+  }
+  .div > * {
+    border-radius: 0 !important;
+  }
+}

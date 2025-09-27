@@ -1,0 +1,15 @@
+export default {
+  'apikey.title': 'API Key',
+  'apikey.disable.confirm.title': 'Disable key',
+  'apikey.disable.confirm.message': 'Do you want to disable the key?',
+  'apikey.add.title': 'Generate new key',
+  'apikey.generate': 'Generate key',
+  'apikey.disabled.success': 'Key disabled successfully',
+  'apikey.disabled.no.lines.affected': 'No lines affected',
+  'apikey.limit.exceeded': 'Key limit exceeded, disable a key to add a new one',
+  'apikey.show.title': 'Key generated successfully',
+  'apikey.alert.keep.key': 'Copy and save your key, for security reasons it will be deleted when you close this window',
+  'apikey.keep.confirm.title': 'Key copy confirmation',
+  'apikey.keep.confirm.message': 'Confirm that your key has already been copied and saved. It will not be possible to recover it by the system.',
+  'apikey.default.description': 'Access key generated in',
+}

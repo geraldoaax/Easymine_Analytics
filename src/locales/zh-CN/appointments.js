@@ -1,0 +1,61 @@
+export default {
+  'select.detail': '选择视图',
+  'appointments.export.filename.prefix': '生产记录',
+  'appointments.export.sheet.tipping': '卸料',
+  'appointments.export.sheet.travels': '行程',
+  'appointments.tab.source': '来源',
+  'appointments.tab.sourceEquipment': '装载设备',
+  'appointments.tab.material': '材料',
+  'appointments.tab.equipments': '设备',
+  'appointments.tab.destiny': '目的地',
+  'appointments.tab.activityType': '活动类型',
+  'appointments.label.mass': '质量',
+  'appointments.label.travels': '行程',
+  'appointments.label.centerCost': '成本中心',
+  'appointments.label.destiny': '目的地',
+  'appointments.label.equipments': '设备',
+  'appointments.label.material': '材料',
+  'appointments.label.sourceEquipment': '装载设备',
+  'appointments.label.sourceEquipmetLoad': '来源/装载设备',
+  'appointments.label.source': '来源',
+  'appointments.label.activityType': '活动类型',
+  'appointments.label.total': ' 总计',
+
+  'title.appointment.analysisradiogroup': '分析',
+  'production.appointment.analysis.empty': '停用分析',
+  'production.appointment.analysis.emptyLoad': '空载卸料',
+  'production.appointment.analysis.outsideVirtualFence': '超出目的地区域',
+  'production.appointment.analysis.timeTipping': '卸料时间少于20秒',
+  'production.appointment.analysis.openRecord': '未完成的记录',
+
+  'report.menu.options.tree.deleteDisconsider': '删除/忽略',
+  'report.menu.options.tree.deleteDisconsider.title': '删除/忽略生产',
+
+  'appointments.tree.deleteDisconsider.table.tag': '标签',
+  'appointments.tree.deleteDisconsider.table.controleHoraID': '控制小时ID',
+  'appointments.tree.deleteDisconsider.table.hora': '小时',
+  'appointments.tree.deleteDisconsider.table.valor': '值',
+
+  'production.multiple.ciclo.disregard.add': '忽略',
+  'production.multiple.ciclo.disregard.delete': '删除',
+
+  'production.ciclo.disregard.error': '错误',
+  'production.ciclo.disregard.processing': '处理中...',
+  'production.ciclo.disregard.success': '完成',
+  'production.ciclo.disregard.pending': '待处理',
+
+    
+  'report.menu.options.tree.consider': '考虑',
+  'report.menu.options.tree.consider.title': '考虑生产',
+
+  'appointments.tree.consider.table.tag': '标签',
+  'appointments.tree.consider.table.controleHoraID': '控制小时ID',
+  'appointments.tree.consider.table.hora': '小时',
+  'appointments.tree.consider.table.valor': '值',
+
+  'production.multiple.ciclo.consider.add': '考虑',
+  'production.multiple.ciclo.consider.error': '错误',
+  'production.ciclo.consider.processing': '处理中...',
+  'production.ciclo.consider.success': '完成',
+  'production.ciclo.consider.pending': 'Pending',
+}

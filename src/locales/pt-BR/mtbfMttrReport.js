@@ -1,0 +1,16 @@
+export default {
+  'report.title.mtbfMttrReport': 'Relatório MTBF-MTTR',
+  'report.title.export.mtbfMttrReport': 'Relatório MTBF-MTTR',
+  'field.mtbfMttrReport.tag': 'Tag',
+  'field.mtbfMttrReport.classification': 'Classificação Equipamentos',
+  'field.mtbfMttrReport.type': 'Tipo',
+  'field.mtbfMttrReport.hourHC': 'Horas HC',
+  'field.mtbfMttrReport.hour': 'Horas HT',
+  'field.mtbfMttrReport.hourHMC': 'Horas HMC',
+  'field.mtbfMttrReport.quantityHMC': 'Quant. HMC',
+  'field.mtbfMttrReport.mtbf': 'MTBF',
+  'field.mtbfMttrReport.mttr': 'MTTR',
+  'field.mtbfMttrReport.equipmentSectorAcronym': 'Sigla',
+  'field.mtbfMttrReport.equipmentSectorDescription': 'Setor Designado',
+  idioma: 'pt-br',
+}

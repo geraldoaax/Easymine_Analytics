@@ -1,0 +1,13 @@
+{
+  "name": "refator",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "graph-fs": "^0.0.6",
+    "lodash": "^4.17.20",
+    "path": "^0.12.7",
+    "wrench": "^1.5.9"
+  }
+}

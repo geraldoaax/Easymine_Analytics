@@ -1,0 +1,21 @@
+export default {
+  'report.title.speedRecord': '速度记录',
+  'report.title.export.speedRecord': 'Speed Record',
+  'field.checklistEquipment.tagPrefix': '标签前缀',
+  'field.checklistEquipment.tagNumber': '标签编号',
+  'field.checklistEquipment.date': '日期',
+  'field.checklistEquipment.latitude': '纬度',
+  'field.checklistEquipment.longitude': '经度',
+  'field.checklistEquipment.altitude': '高度',
+  'field.checklistEquipment.speed': '速度',
+  'field.checklistEquipment.occurrenceType': '事件类型',
+  'field.checklistEquipment.operator': '操作员',
+  'field.checklistEquipment.front': '前方',
+  'field.checklistEquipment.originLocalFront': '原始地点前方',
+  'field.checklistEquipment.frontLocationDesination': '目的地前方',
+  'field.checklistEquipment.routeDescription': '路线描述',
+  'report.title.speedRecordEPSG': '速度记录 - EPSG',
+  idioma: 'zh-cn',
+
+  'resportSpeedRecord.message.validation.Data': '最大搜索期间是',
+}

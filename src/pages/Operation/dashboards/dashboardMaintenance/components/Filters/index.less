@@ -1,0 +1,28 @@
+@import '~antd/../../src/variables.less';
+
+.formContent {
+  width: 100%;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  :global(.ant-form-item) {
+    flex: 1;
+    min-width: 145px;
+    margin-bottom: 16px;
+  }
+
+  :global(.ant-picker) {
+    width: 100%;
+  }
+}
+
+.resetButton {
+  display: flex;
+  justify-content: flex-end;
+
+  a {
+    font-size: 16px;
+    text-decoration: underline;
+  }
+}

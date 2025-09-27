@@ -1,0 +1,15 @@
+export default {
+  'tools.tracksimulation.title': '跟踪模拟',
+  'tools.tracksimulation.filter.title': '过滤器',
+  'track.simulation.speed': '速度',
+  'track.simulation.duration': '持续时间',
+  'track.simulation.observation': '观察',
+  'track.simulation.tipping': '卸车',
+  'track.simulation.actions': '操作',
+  'track.simulation.duration.validation': '当速度为零时，持续时间是必填的',
+  'track.simulation.speed.validation': '速度是必填的',
+  'tools.tracksimulation.warn.speed.zero': '无法更改速度为0的项目的位置',
+  'tools.external.functionality.alert.offline.msg': '该功能当前未接收数据',
+  'tools.external.functionality.alert.not.respond.msg': '该功能未响应',
+  'tools.external.functionality.weight.scale': '外部秤',
+}

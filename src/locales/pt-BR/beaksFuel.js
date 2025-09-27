@@ -1,0 +1,40 @@
+export default {
+    'beaks': 'Bicos',
+    'beaks.title': 'Bicos',
+    'beaks.add.title': 'Adicionar Bico',
+    'beaks.edit.title': 'Editar Bico',
+
+    'beaks.add.success': 'Bico adicionado com sucesso.',
+    'beaks.add.error': 'Erro ao adicionar Bico.',
+    'beaks.update.success': 'Bico alterado com sucesso.',
+    'beaks.update.error': 'Erro ao editar Bico.',
+
+    'beaks.error.not.found': 'Bico não encontrado',
+    'beaks.error.compartment.not.found': 'Compartimento não encontrado.',
+    'beaks.error.compartment.is.inactive': 'O compartimento selecionado está inativo.',
+    'beaks.error.bomb.not.found': 'Bomba não encontrado.',
+    'beaks.error.bomb.is.inactive': 'A bomba selecionada está inativa.',
+    'beaks.error.record.not.found': 'Cadastro não encontrado.',
+    'beaks.error.bomb.already.linked': 'Essa bomba já está vinculada a outro tanque.',
+
+    'beaks.supply.point.validation': 'Local de Abastecimento não pode ser vazio.',
+    'beaks.tank.validation': 'Tanque não pode ser vazio.',
+    'beaks.compartments.validation': 'Compartimento não pode ser vazio.',
+    'beaks.material.validation': 'Material não pode ser vazio.',
+    'beaks.bomb.validation': 'Bomba não pode ser vazio.',
+    'beaks.description.validation': 'Descrição não pode ser vazio.',
+    'beaks.description.validation.unique': 'Descrição deve ser única.',
+    'beaks.active.validation': 'Ativo não pode ser vazio.',
+
+    'supplyPoint.select.placeholder': 'Selecione um posto',
+    'tank.select.placeholder': 'Selecione um tanque',
+    'compartment.select.placeholder': 'Selecione um compartimento',
+    'material.select.placeholder': 'Selecione um material',
+    'description.input.placeholder': 'Informe uma descrição',
+    'bomb.select.placeholder': 'Selecione uma bomba',
+    'active.select.placeholder': 'Selecione (Sim / Não)',
+    'beaks.select.compartment.to.view.material': 'Selecione um compartimento para ver o material vinculado.',
+    'beaks.error.already.exist.a.beak.for.this.train': 'Já existe um bico para este comboio',
+    
+    'idioma': 'pt-br',
+}

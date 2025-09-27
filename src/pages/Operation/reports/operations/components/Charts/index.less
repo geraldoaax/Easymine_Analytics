@@ -1,0 +1,48 @@
+@import '~antd/../../src/variables.less';
+
+.div > * {
+  align-items: center;
+  height: '60vh';
+  padding-bottom: 0.8%;
+  color: #909090;
+  text-align: center;
+  //background-color: @bgPrimaryColor;
+  background-color: #112432;
+  border-radius: 4px;
+  box-shadow: @shadow-1-down;
+  .Col > * {
+    background-color: #909090;
+  }
+}
+
+.control > * {
+  height: 300px;
+  overflow: auto;
+}
+
+.Chart > * {
+  margin-top: 10px;
+  width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.DataRow > * {
+  margin-top: 50px;
+  width: 100%;
+}
+
+.Collapse > * {
+  margin-left: 20px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+@media screen and (max-width: @screen-xs) {
+  .div {
+    width: 100% !important;
+  }
+  .div > * {
+    border-radius: 0 !important;
+  }
+}

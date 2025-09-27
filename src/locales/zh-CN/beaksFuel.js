@@ -1,0 +1,40 @@
+export default {
+  beaks: '喷嘴',
+  'beaks.title': '喷嘴',
+  'beaks.add.title': '添加喷嘴',
+  'beaks.edit.title': '编辑喷嘴',
+
+  'beaks.add.success': '喷嘴添加成功。',
+  'beaks.add.error': '添加喷嘴时出错。',
+  'beaks.update.success': '喷嘴修改成功。',
+  'beaks.update.error': '编辑喷嘴时出错。',
+
+  'beaks.error.not.found': '未找到喷嘴',
+  'beaks.error.compartment.not.found': '未找到隔间。',
+  'beaks.error.compartment.is.inactive': '所选隔间已停用。',
+  'beaks.error.bomb.not.found': '未找到泵。',
+  'beaks.error.bomb.is.inactive': '所选泵已停用。',
+  'beaks.error.record.not.found': '未找到记录。',
+  'beaks.error.bomb.already.linked': '该泵已连接到另一个油罐。',
+
+  'beaks.supply.point.validation': '供应点不能为空。',
+  'beaks.tank.validation': '油罐不能为空。',
+  'beaks.compartments.validation': '隔间不能为空。',
+  'beaks.material.validation': '材料不能为空。',
+  'beaks.bomb.validation': '泵不能为空。',
+  'beaks.description.validation': '描述不能为空。',
+  'beaks.description.validation.unique': '描述必须唯一。',
+  'beaks.active.validation': '激活不能为空。',
+
+  'supplyPoint.select.placeholder': '选择一个加油站',
+  'tank.select.placeholder': '选择一个油罐',
+  'compartment.select.placeholder': '选择一个隔间',
+  'material.select.placeholder': '选择一种材料',
+  'description.input.placeholder': '请输入描述',
+  'bomb.select.placeholder': '选择一个泵',
+  'active.select.placeholder': '选择 (是 / 否)',
+  'beaks.select.compartment.to.view.material': '选择一个隔间以查看关联的材料。',
+  'beaks.error.already.exist.a.beak.for.this.train': '此列车已经有一个喷嘴',
+
+  idioma: 'zh-cn',
+}

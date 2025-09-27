@@ -1,0 +1,25 @@
+.chartsContent {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.chartDaily {
+  width: 69%;
+  margin: 0 0 40px;
+}
+
+.chatTotal {
+  width: 29%;
+  margin: 10px 0;
+}
+
+@media screen and (max-width: 1366px) {
+  .chartDaily,
+  .chatTotal {
+    width: 100%;
+  }
+  .chartsContent {
+    flex-direction: column;
+  }
+}

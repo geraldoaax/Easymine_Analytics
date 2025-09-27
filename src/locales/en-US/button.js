@@ -1,0 +1,16 @@
+export default {
+  'button.Update': 'Update',
+  'button.Updating': 'Updating',
+  'button.search.placeholder': 'Search',
+  'button.ok': 'OK',
+  'button.export.xls.tooltip': 'Export data to excel spreadsheet',
+  'button.export.pdf.tooltip': 'Export dashboard to PDF file',
+  'button.history.deleted': 'Deletion History',
+  'button.alloc.all': 'Allocate All',
+  'button.add': 'Add',
+  'button.include': 'Include',
+  'button.destinate': 'Destinate',
+  'button.programming': 'Programming',
+  'button.destinate.machine': 'Destinate Machine',
+  'button.deallocate.machine': 'Deallocate Machine',
+}

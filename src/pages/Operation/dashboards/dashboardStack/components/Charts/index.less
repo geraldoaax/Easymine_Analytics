@@ -1,0 +1,35 @@
+@import '~antd/../../src/variables.less';
+
+.container {
+  position: relative;
+}
+
+.loading {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 18;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background-color: #1b1b2bba;
+  border-radius: 8px;
+  cursor: not-allowed;
+}
+
+.title {
+  margin-top: 15px;
+}
+
+.formItem {
+  width: 225px;
+  margin-bottom: 10px;
+}
+
+.select {
+  :global(.ant-select-selector) {
+    border-radius: 8px !important;
+  }
+}

@@ -1,0 +1,43 @@
+export default {
+  'compartmentsFuel': 'Compartimentos',
+  'compartmentsFuel.title': 'Compartimentos',
+  'compartmentsFuel.add.title': 'Adicionar Compartimento',
+  'compartmentsFuel.edit.title': 'Editar Compartimento',
+
+  'compartmentsFuel.add.success': 'Compartimento adicionado com sucesso.',
+  'compartmentsFuel.add.error': 'Erro ao adicionar Compartimento.',
+  'compartmentsFuel.update.success': 'Compartimento alterado com sucesso.',
+  'compartmentsFuel.update.error': 'Erro ao editar Compartimento.',
+
+  'compartments.error.exceeding.capacity': 'A soma da capacidade digitada com os compartimentos vinculados excede a capacidade total do tanque.',
+  'compartments.error.is.not.empty': 'Não é possível desativar, existe material no compartimento.',
+  'compartments.error.tank.not.found': 'Tanque não encontrado.',
+  'compartments.error.tank.is.inactive': 'O tanque selecionado está inativo.',
+  'compartments.error.material.not.found': 'Material não encontrado.',
+  'compartments.error.material.is.inactive': 'O material selecionado está inativo.',
+  'compartments.error.record.not.found': 'Cadastro não encontrado.',
+  'compartments.error.capacity.less.than.current.stock': 'A capacidade não pode ser menor que a quantidade do estoque atual.',
+
+  'compartmentsFuel.supply.point.validation': 'Local de Abastecimento não pode ser vazio.',
+  'compartmentsFuel.tank.validation': 'Tanque não pode ser vazio.',
+  'compartmentsFuel.material.validation': 'Material não pode ser vazio.',
+  'compartmentsFuel.description.validation': 'Descrição não pode ser vazio.',
+  'compartmentsFuel.description.validation.unique': 'Descrição deve ser única.',
+  'compartmentsFuel.capacity.validation': 'Capacidade não pode ser vazio.',
+  'compartmentsFuel.capacity.greater.validation': 'Capacidade inválida.',
+  'compartmentsFuel.active.validation': 'Ativo não pode ser vazio.',
+
+  'current.stock': 'Estoque atual',
+  'supplyPoint.select.placeholder': 'Selecione um posto',
+  'tank.select.placeholder': 'Selecione um tanque',
+  'material.select.placeholder': 'Selecione um material',
+  'description.input.placeholder': 'Informe uma descrição',
+  'active.select.placeholder': 'Selecione (Sim / Não)',
+  'capacity.input.placeholder': 'Informe a capacidade',
+  'linked.compartments': 'Compartimentos vinculados',
+  'select.tank.to.view.linked.compartments': 'Selecione um tanque para visualizar os compartimentos vinculados.',
+  'compartments.error.linked.tank.is.inative': 'Não é possível ativar, o tanque vinculado está inativo',
+  'tank.error.already.exist.a.compartment.for.this.train': 'Já existe um compartimento para este tanque(comboio)',
+
+  'idioma': 'pt-br',
+}

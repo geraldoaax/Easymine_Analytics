@@ -1,0 +1,91 @@
+.container {
+  display: grid;
+  grid-gap: 10px;
+  grid-template-rows: auto;
+  grid-template-columns:
+    calc(25% - 7.5px)
+    calc(25% - 7.5px)
+    calc(25% - 7.5px)
+    calc(25% - 7.5px);
+  width: 100%;
+  margin: 0 auto;
+}
+
+.chartContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: self-start;
+  width: 100%;
+  margin: 0 auto;
+  padding: 10px;
+  background-color: #1a1b2f;
+  border-radius: 12px;
+}
+
+.title {
+  width: 100%;
+  margin: 0 0 20px 0;
+  padding: 0;
+  overflow: hidden;
+  font-weight: 600;
+  font-size: 18px;
+
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.chart {
+  height: 300px !important;
+}
+
+@media screen and (min-width: 1899px) {
+  .container {
+    grid-template-areas:
+      'chart1 chart2'
+      'chart3 chart4';
+    grid-template-rows: auto auto;
+    grid-template-columns: calc(50% - 5px) calc(50% - 5px);
+  }
+  .chart {
+    height: 150px !important;
+  }
+  .chart1 {
+    grid-area: chart1;
+  }
+  .chart2 {
+    grid-area: chart2;
+  }
+  .chart3 {
+    grid-area: chart3;
+  }
+  .chart4 {
+    grid-area: chart4;
+  }
+}
+
+.containerGrid2 {
+  display: grid !important;
+  grid-gap: 10px !important;
+  grid-template-areas:
+    'chart1 chart2'
+    'chart3 chart4' !important;
+  grid-template-rows: auto auto !important;
+  grid-template-columns: calc(50% - 5px) calc(50% - 5px) !important;
+  width: 100%;
+  margin: 0 auto !important;
+}
+.containerGrid2 .chart {
+  height: 150px !important;
+}
+.containerGrid2 .chart1 {
+  grid-area: chart1;
+}
+.containerGrid2 .chart2 {
+  grid-area: chart2;
+}
+.containerGrid2 .chart3 {
+  grid-area: chart3;
+}
+.containerGrid2 .chart4 {
+  grid-area: chart4;
+}

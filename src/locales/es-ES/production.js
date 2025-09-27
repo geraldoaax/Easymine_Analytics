@@ -1,0 +1,152 @@
+export default {
+  'report.shift': 'Cambio',
+  'report.menu.options.title': 'Opciones',
+  'report.menu.optionsMultiples.title': 'Opciones para Viajes',
+  'report.menu.options.tree.details': 'Detalles',
+  'report.menu.options.tree.changeActivity': 'Para Editar Actividad',
+  'report.menu.options.tree.changeEquipment': 'Para Editar Equipo de Carga',
+  'report.menu.options.tree.tracker': 'Sendero',
+  'report.menu.options.tree.loading.tipping.point': 'Punto de Carga y Báscula',
+  'report.menu.options.tree.loading.tipping.points':
+    'Puntos de Carga y Báscula',
+  'report.menu.options.tree.export': 'Exportar',
+  'report.menu.options.tree.delete': 'Borrar Viaje',
+  'report.menu.options.tree.disregard': 'Desconsiderar Producción',
+  'report.menu.options.tree.consider': 'Considerar Producción',
+  'component.titleButton.Disregard': 'Desconsiderar',
+  'component.titleButton.Consider': 'Considerar',
+  'checkbox.trip.disregard': 'Producción Ignorada',
+  'component.titleButton.Return': 'Volver',
+  'production.appointment.cyclo': 'CICLO',
+  'production.appointment.tipping': 'BASCULANTE',
+  'production.appointment.mass': 'MASA',
+  'production.appointment.info': 'INFORMACIÓN',
+  'production.ciclo.details.title': 'Detalles del ciclo',
+  'production.ciclo.delete.title': 'Excluir Producción',
+  'production.ciclo.disregard.title': 'Desconsiderar Producción',
+  'production.ciclo.consider.title': 'Considerar Producción',
+  'production.ciclo.delete.advice.warnig':
+    'Solo es posible excluir, efectivamente, la carga de producción.',
+  'production.ciclo.details.field.mass': 'Movimiento (tonelada)',
+  'production.ciclo.details.field.tag': 'Equipo',
+  'production.ciclo.details.field.dmt': 'DistAncia Total(km)',
+  'production.ciclo.details.field.operator': 'Operador',
+  'production.ciclo.details.field.operation': 'Operación',
+  'production.ciclo.details.field.startDate': 'Fecha Hora Inicio',
+  'production.ciclo.details.field.endDate': 'Fecha de finalización Hora',
+  'production.ciclo.details.field.tagCarga': 'Máquina de carga',
+  'production.ciclo.details.field.material': 'Material',
+  'production.ciclo.details.field.user.change': 'Cambiar usuario',
+  'production.ciclo.details.field.date.change': 'Fecha Hora del cambio',
+  'production.ciclo.details.field.input': 'Aporte',
+  'production.ciclo.details.field.status': 'Cierre',
+  'production.ciclo.changeActivity.title': 'Cambiar Actividad de Viaje',
+  'production.ciclo.changeActivity.sucess': 'Actividad actualizada con éxito.',
+  'production.ciclo.changeActivity.exist':
+    'Este viaje ya está en esta actividad.',
+  'production.ciclo.changeActivity.error': 'Error al actualizar la Actividad.',
+  'production.ciclo.changeMutiplesProductionsActivity.sucess':
+    'Todos los viajes, no cerrados, se han actualizado correctamente en la actividad elegida.',
+  'production.ciclo.changeMutiplesProductionsActivity.error':
+    'Error al actualizar la actividad.',
+  'production.ciclo.changeMutiplesProductionsActivity.error.close': 'Todas las viajes están cerradas, y no fue posible actualizar en la actividad elegida.',
+  'production.loadingRateInput.title': 'Actualizar tasa de cargo',
+  'production.loadingRateInput.error': 'Este valor de no es válido',
+  'production.loadingRateInput.label': 'Tasa de carga (ton/h)',
+  'production.loadingRateInput.placeholder':
+    'Introduce la nueva tarifa de cobro',
+  'production.origemStatus.add': 'Agregar',
+  'production.origemStatus.remove': 'Quitarlo',
+  'production.origemStatus.equipments': 'Equipos de transporte',
+  'production.origemStatus.error.loadingRate':
+    'No se pudo agregar la tarifa de carga',
+  'production.origemStatus.error.tryLater': 'Vuelva a intentarlo más tarde',
+  'production.origemStatus.success.loadingRate':
+    'Tasa de carga planificada actualizada',
+  'production.origemStatus.success': 'Éxito',
+  'production.hour.add.error': 'Hora no válida.',
+  'controllHourDelete.success': 'Viajada eliminada con éxito.',
+  'controllHourNoLoadProduction.error':
+    'Solo es posible eliminar carga de producción.',
+  'controllHourDelete.error': 'Error al eliminar carga de producción.',
+  'production.ciclo.changeActivityMultiple.title':
+    'Cambiar Actividad de Viajes Seleccionadas',
+  'production.ciclo.disregard.add': 'Producción ignorado.',
+  'production.ciclo.consider.add': 'Producción considerada.',
+  'production.ciclo.disregard.error': 'Error al ignorar el producción.',
+  'production.ciclo.consider.error': 'Error al considerar el producción.',
+  'production.ciclo.data.warning': 'No se encontraron producciones.',
+  'production.ciclo.datasector.warning':
+    'No se encontraron producciones para el sector seleccionado.',
+  'production.ciclo.changeActivity.button.confirm': 'Confirmar',
+
+  'production.ciclo.changeLoadEquipment.title':
+    'Cambiar Equipo de Carga del Viaje',
+  'production.ciclo.changeLoadEquipment.success':
+    'Equipo de Carga actualizado con éxito.',
+  'production.ciclo.changeLoadEquipment.exist':
+    'Este Viaje ya tiene este Equipo de Carga.',
+  'production.ciclo.changeLoadEquipment.failure':
+    'Fallo al actualizar el Equipo de Carga.',
+
+  'production.ciclo.changeLoadEquipmentMultiple.title':
+    'Cambiar Equipo de Carga de los Viajes Seleccionados',
+  'production.ciclo.changeMutiplesProductionsLoadEquipment.success':
+    'Todos los viajes se han actualizado con éxito con el Equipo de Carga elegido.',
+  'production.ciclo.changeMutiplesProductionsLoadEquipment.error':
+    'Fallo al actualizar el Equipo de Carga.',
+
+  //#region Report
+  'report.title.production': 'Informe de producción',
+  'report.title.export.production': 'Informe de producción',
+  'field.production.cycleID': 'ID de ciclo',
+  'field.production.year': 'Año',
+  'field.production.month': 'Mes',
+  'field.production.day': 'Día',
+  'field.production.dateTimeEnd': 'Fecha/Hora final',
+  'field.production.shift': 'Turno',
+  'field.production.class': 'Clase',
+  'field.production.classification': 'Clasificación',
+  'field.production.transportFleet': 'Flota de transporte',
+  'field.production.tag': 'Etiqueta',
+  'field.production.designatedSector': 'Sector designado',
+  'field.production.operator': 'Operador',
+  'field.production.cargoTag': 'Etiqueta de carga',
+  'field.production.cargoClassification': 'Clasificación de carga',
+  'field.production.cargoFleet': 'Flota de carga',
+  'field.production.mine': 'Mina',
+  'field.production.activity': 'Actividad',
+  'field.production.activitySector': 'Sector de actividad',
+  'field.production.origin': 'Origen',
+  'field.production.destiny': 'Destino',
+  'field.production.activityType': 'Tipo de actividad',
+  'field.production.materialSpecification': 'Especificación de material',
+  'field.production.material': 'Material',
+  'field.production.plannedDistanceMeters': 'Distancia planificada (Metros)',
+  'field.production.dmtCycleMeters': 'DMT. Ciclo (Metros)',
+  'field.production.fire': 'Fuego',
+  'field.production.mass': 'Masa',
+  'field.production.observation': 'Obs.:',
+  'field.production.inputType': 'Tipo de entrada',
+  //#endregion Report
+
+  'production.tabs.actionArea.checkbox': 'Activar Modo de Selección',
+  'production.tabs.actionArea.button': 'Opciones',
+  'production.tabs.actionArea.button.selectAllProduction': 'Seleccionar Toda la Producción',
+  'production.tabs.actionArea.button.deselectAllProduction': 'Desactivar Modo de Selección',
+
+  
+  'production.ciclo.removeClosed.title': 'Remover Cierre de Producción',
+  'report.menu.options.tree.removeClosed.title': 'Remover Cierre de Producción',
+  'report.menu.options.tree.removeClosed': 'Remover Cierre de Producción',
+  'production.ciclo.open.pending': 'Pendiente',
+  'production.ciclo.open.processing': 'Procesando',
+  'production.ciclo.open.error': 'Error al remover cierre de producción.',
+  'production.ciclo.open.success': 'Cierre de producción removido con éxito.',
+  'production.ciclo.removeClosed.add': 'Cierre de producción removido con éxito',
+  'production.ciclo.removeClosed.error': 'Error al remover cierre de producción.',    
+  'production.ciclo.removeClosed.error.close': 'Todas las viajes están cerradas, y no fue posible remover el cierre.',
+  'production.multiple.ciclo.removeClosed.add': 'Removido',
+  'component.titleButton.RemoveClosed': 'Remover',
+
+}

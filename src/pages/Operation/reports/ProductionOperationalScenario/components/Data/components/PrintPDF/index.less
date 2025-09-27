@@ -1,0 +1,40 @@
+@media print {
+  .printContent {
+    width: 100%;
+  }
+}
+
+.mainPrint {
+  position: absolute;
+  z-index: -100000;
+  display: flex;
+  min-width: 1px;
+  max-width: 1px;
+  min-height: 1px;
+  max-height: 1px;
+  overflow: scroll;
+  background-color: #232333;
+}
+
+.printContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 1123px;
+  margin: 0;
+  padding: 0;
+  background-color: transparent !important;
+  // background-color: #232333 !important; // cor do fundo easymine
+}
+
+.Button {
+  height: 35px;
+  color: #7a85a1;
+  background-color: #2c2e41;
+  border-color: #232333;
+  border-radius: 4px;
+
+  span > * {
+    color: #44d1dd;
+  }
+}

@@ -1,0 +1,43 @@
+.containerCarousel {
+  position: relative;
+  width: 100%;
+  //   margin-bottom: 8px;
+  padding: 8px 0;
+  overflow: hidden;
+  color: white;
+  // background: #232333;
+}
+
+.carouselTrack {
+  display: inline-flex;
+  min-width: 100%;
+  white-space: nowrap;
+  animation: scroll linear infinite;
+  will-change: transform;
+}
+
+.carouselItem {
+  display: flex;
+  flex-shrink: 0;
+  gap: 15px;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.containerInfo {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 12px;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.containerCarousel:hover .carouselTrack {
+  animation-play-state: paused;
+}

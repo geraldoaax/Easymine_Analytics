@@ -1,0 +1,95 @@
+export default {
+  'configTelemetria.edit.title': '编辑配置',
+  'configTelemetria.add.title': '添加配置',
+  'configTelemetria.table.column.configTelemetriaID': '标识符',
+  'configTelemetria.table.column.Tag': '标签',
+  'configTelemetria.table.column.ValorAltaRPM': '高转速值',
+  'configTelemetria.table.column.ValorAltaTemperatura': '高温值',
+  'configTelemetria.table.column.TempoAltaRPM': '高转速时间',
+  'configTelemetria.table.column.TempoAltaTemperatura': '高温时间',
+  'configTelemetria.table.column.TempoOscioso': '空闲时间',
+  'configTelemetria.table.column.Ativo': '激活',
+  'configTelemetria.table.column.Bascula': '秤',
+  'configTelemetria.button.search': '搜索',
+  'configTelemetria.button.clear': '清除',
+  'configTelemetria.title': '遥测配置',
+  'configTelemetria.select.sensor.can': 'CAN',
+  'configTelemetria.select.sensor.vims': 'VIMS',
+  'configTelemetria.select.sensor.plm': 'PLM',
+  'configTelemetria.select.sensor.telemetria': '遥测',
+  'configTelemetria.select.sensor.manual': 'EasyminePlus',
+  'equipment.label.bascula': '周期结束传感器',
+
+  'configTelemetria.label.configTelemetriaID': '标识符',
+  'configTelemetria.label.Tag': '标签',
+  'configTelemetria.label.ValorAltaRPM': '发动机高转速警报参考值（转速/分钟）',
+  'configTelemetria.label.ValorAltaTemperatura':
+    '发动机高温警报参考值（摄氏度）',
+  'configTelemetria.label.TempoAltaRPM': '触发高转速警报的时间间隔（秒）',
+  'configTelemetria.label.TempoAltaTemperatura': '触发高温警报的时间间隔（秒）',
+  'configTelemetria.label.TempoOscioso': '触发设备空闲警报的时间间隔（秒）',
+  'configTelemetria.label.ativo': '激活配置',
+  'configTelemetria.label.bascula': '周期结束传感器',
+  'configTelemetria.label.bascula.automatic': '自动秤',
+  'configTelemetria.label.bascula.index': '秤传感器端口',
+
+  'configTelemetria.Tag.validation': '标签无效',
+  'configTelemetria.configTelemetriaID.validation': '标识符无效',
+  'configTelemetria.ValorAltaRPM.validation': '高转速值无效',
+  'configTelemetria.ValorAltaTemperatura.validation': '高温值无效',
+  'configTelemetria.TempoAltaTemperatura.validation': '高温时间无效',
+  'configTelemetria.TempoAltaRPM.validation': '高转速时间无效',
+  'configTelemetria.TempoOscioso.validation': '空闲时间无效',
+  'configTelemetria.update.success': '配置成功保存！',
+  'configTelemetria.update.error': '更新记录时出错',
+  'configTelemetria.update.value.error': '数字字段必须大于零',
+  'configTelemetria.add.value.error': '数字字段必须大于零',
+  'configTelemetria.table.column.userEdit': '修改用户',
+  'configTelemetria.table.dateEdit': '修改日期',
+  'configTelemetria.table.dateCreate': '创建日期',
+  'error.telemetry.configuration.store.equipmentID.invalid': '设备是必填项',
+  'error.telemetry.configuration.store.valorAltaRPM.invalid':
+    '高转速值是必填项',
+  'error.telemetry.configuration.store.tempoOscioso.invalid':
+    '空闲时间是必填项',
+  'error.telemetry.configuration.store.valorAltaTemperatura.invalid':
+    '高温值是必填项',
+  'error.telemetry.configuration.store.tempoAltaTemperatura.invalid':
+    '高温时间是必填项',
+  'error.telemetry.configuration.store.tempoAltaRPM.invalid':
+    '高转速时间是必填项',
+  'error.telemetry.configuration.store.bascula.invalid': '秤是必填项',
+  'error.telemetry.configuration.store.bascula.automatic.invalid':
+    '自动秤是必填项',
+  'error.telemetry.configuration.store.bascula.index.invalid': '秤索引是必填项',
+  'error.telemetry.configuration.store.ativo.invalid': '激活状态是必填项',
+  'error.telemetry.configuration.update.id.invalid': '标识符是必填项',
+  'error.telemetry.configuration.update.equipmentID.invalid': '设备是必填项',
+  'error.telemetry.configuration.update.valorAltaRPM.invalid':
+    '高转速值是必填项',
+  'error.telemetry.configuration.update.tempoOscioso.invalid':
+    '空闲时间是必填项',
+  'error.telemetry.configuration.update.valorAltaTemperatura.invalid':
+    '高温值是必填项',
+  'error.telemetry.configuration.update.tempoAltaTemperatura.invalid':
+    '高温时间是必填项',
+  'error.telemetry.configuration.update.tempoAltaRPM.invalid':
+    '高转速时间是必填项',
+  'error.telemetry.configuration.update.bascula.invalid': '秤是必填项',
+  'error.telemetry.configuration.update.bascula.automatic.invalid':
+    '自动秤是必填项',
+  'error.telemetry.configuration.update.bascula.index.invalid':
+    '秤索引是必填项',
+  'configTelemetria.update.error': '更新记录时出错',
+  'configTelemetria.add.error': '添加记录时出错',
+  'telemetria.configuration.update.success': '配置更新成功！',
+  'telemetria.configuration.add.success': '配置添加成功！',
+  'plm.status.on': 'PLM 开启',
+  'plm.status.off': 'PLM 关闭',
+  'plm.status.inactive': 'PLM 不活跃',
+  'telemetria.download.telemetry': '下载遥测数据',
+  'telemetria.download.gateway': '下载网关数据',
+  'configuration.plus.update.title': '更新配置 Plus',
+  'configuration.plus.add.title': '添加配置 Plus',
+  'configuration.plus.label.title': '配置 Plus',
+}

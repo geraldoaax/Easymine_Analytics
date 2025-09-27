@@ -1,0 +1,15 @@
+export default {
+  'tools.tracksimulation.title': 'Track Simulation',
+  'tools.tracksimulation.filter.title': 'Filters',
+  'track.simulation.speed': 'Speed',
+  'track.simulation.duration': 'Duration',
+  'track.simulation.observation': 'Observation',
+  'track.simulation.actions': 'Actions',
+  'track.simulation.tipping': 'Tipping',
+  'track.simulation.duration.validation': 'Duration is required when speed is 0',
+  'track.simulation.speed.validation': 'Speed is required',
+  'tools.tracksimulation.warn.speed.zero': 'Cannot change position of an item with speed 0',
+  'tools.external.functionality.alert.offline.msg': 'Functionality is not receiving data at the moment',
+  "tools.external.functionality.alert.not.respond.msg": 'Functionality is not responding',
+  'tools.external.functionality.weight.scale': 'External weight scale',
+}

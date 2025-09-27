@@ -1,0 +1,18 @@
+export default {
+  'reportOperations.title': '操作',
+  'reportOperations.export.title': 'Operations',
+  'reportOperations.columTable.Tag': '标签',
+  'reportOperations.columTable.Frota': '车队',
+  'reportOperations.columTable.Frente': '前方',
+  'reportOperations.columTable.DataHoraInício': '开始日期和时间',
+  'reportOperations.columTable.DataHoraFim': '结束日期和时间',
+  'reportOperations.columTable.Horatotal': '总时间',
+  'reportOperations.columTable.HoraDecimal': '小数时间',
+  'reportOperations.columTable.UsuárioResponsável': '责任用户',
+  'reportOperations.columTable.UsuárioObservação': '观察用户',
+  'reportOperations.columTable.Observação': '备注',
+  'reportOperations.issuedOn': '报告发布日期',
+  'reportOperations.period': '期间从: ',
+  'reportOperations.titlepdf.operations': '操作.pdf',
+  'reportOperations.tothe': '至',
+}

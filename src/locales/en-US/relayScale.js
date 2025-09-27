@@ -1,0 +1,41 @@
+export default {
+  'relayScale.title': 'Relay Scale',
+  'relayScale.title.ValidityOfShift': 'Validity of Shift',
+  'relayScale.add.title': 'Relay Scale Registration',
+  'relayScale.title.setUpRelayScale': 'Set up Relay Scale',
+
+  'relayScale.add.success': 'Relay Scale saved successfully',
+  'relayScale.label.relayScaleTableEdition': 'Relay Scale Table',
+
+  'relayScale.label.selectValidityOfShiftForScale': 'Select the validity of shift',
+  'relayScale.label.informRelayScaleCycle': 'Number of scale cycles (in days)',
+  'relayScale.label.validity.period': 'Validity period:',
+  'relayScale.label.shifts': 'Shifts',
+  'relayScale.label.scale.days': 'Scale days',
+  'relayScale.label.to.clean': 'TO CLEAN',
+
+  'relayScale.selectValidityOfShiftForScale.validation': 'Please select the validity of shif to set up the schedule',
+  'relayScale.informRelayScaleCycle.validation': 'Please provide the cycle number of the relay scale (in days)',
+  'relayScale.relayScaleTableEdition.validation': 'Please enter all the details to complete the registration',
+  'relayScaleTable.add.warning': 'Please enter all the details to complete the registration',
+  'relayScale.add.error': 'Please check the data and try again',
+  'relayScale.fieldRelayScaleCycle.validation': 'This field is required',
+  'relayScale.no.shifts.for.this.period': 'There are no shifts for the selected period',
+
+  'relayScale.already.exists.scale': 'There is already a defined scale for this period',
+  'relayScale.current.scale.will.be.deleted': 'If you continue the current scale will be deleted.',
+  'relayScale.want.to.continue': 'Do you wish to continue?',
+
+  'relayScale.label.january': 'January',
+  'relayScale.label.february': 'February',
+  'relayScale.label.march': 'March',
+  'relayScale.label.april': 'April',
+  'relayScale.label.may': 'May',
+  'relayScale.label.june': 'June',
+  'relayScale.label.july': 'July',
+  'relayScale.label.august': 'August',
+  'relayScale.label.september': 'September',
+  'relayScale.label.october': 'October',
+  'relayScale.label.november': 'November',
+  'relayScale.label.december': 'December',
+}

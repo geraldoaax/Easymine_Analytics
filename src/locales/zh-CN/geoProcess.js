@@ -1,0 +1,18 @@
+export default {
+  'geoprocess.mapLayer.streets': '街道',
+  'geoprocess.mapLayer.light': '浅色',
+  'geoprocess.mapLayer.dark': '深色',
+  'geoprocess.mapLayer.outdoors': '户外',
+  'geoprocess.mapLayer.satellite': '卫星',
+  'geoprocess.mapLayer.empty': '空白',
+  'geoprocess.mapLayer.navigation.night': '导航（夜间）',
+  'geoprocess.mapLayer.navigation.day': '导航（白天）',
+  'geoprocess.mapLayer.satellite.streets': '卫星和街道',
+  'geoprocess.style.label': '样式',
+  'geoprocess.title.EquipmentLoading': '装载设备',
+  'geoprocess.title.filters': '过滤器',
+  'geoprocess.title.ToLocate': '定位',
+  'geoprocess.title.Track': '轨迹',
+  'geoprocess.buttom.Apply': '应用',
+  'geoprocess.buttom.Reset': '重置',
+}

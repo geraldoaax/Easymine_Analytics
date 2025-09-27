@@ -1,0 +1,66 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: self-start;
+  width: 100%;
+  height: 450px;
+  margin: 0 auto;
+  padding: 10px;
+  background-color: #1a1b2f;
+  border-radius: 12px;
+}
+
+.title {
+  width: 100%;
+  margin: 0 0 20px 0;
+  padding: 0;
+  overflow: hidden;
+  font-weight: 600;
+  font-size: 18px;
+
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.gridContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.listContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 50%;
+  height: 100%;
+  ol {
+    list-style: decimal;
+  }
+}
+
+.listTitleContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.listTitle {
+  margin: 0;
+  padding: 0;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-items: start;
+  width: 100%;
+  margin-top: 0;
+  color: #a1a1a7;
+}

@@ -1,0 +1,23 @@
+@import '~antd/../../src/variables.less';
+
+.element::-webkit-scrollbar {
+  display: none;
+  height: 85vh;
+  overflow-y: scroll;
+}
+
+.equipment {
+  cursor: pointer;
+
+  &:hover {
+    background-color: fade(@dark, 10);
+  }
+}
+
+.spinContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding-top: 200px;
+}

@@ -1,0 +1,73 @@
+export default {
+  'maintenance.schedule.title': 'Maintenance schedule',
+  'maintenance.schedule.delete.title': 'Delete schedule',
+  'maintenance.schedule.initialize.title': 'Initialize schedule',
+  'maintenance.schedule.toolbar.schedule': 'schedule',
+  'maintenance.schedule.toolbar.print': 'Print',
+  'maintenance.schedule.toolbar.update': 'Update',
+  'maintenance.schedule.toolbar.centralize': 'Centralize',
+  'maintenance.schedule.placeholder.initialize.date':
+    'Enter a date to initialize the selected schedule:',
+  'maintenance.schedule.placeholder.delete.date':
+    'Enter a date to delete the selected schedule:',
+  'maintenance.tag.service': 'Maintenance Services',
+  'maintenance.service.start': 'Start Expected',
+  'maintenance.service.end': 'End Expected',
+  'maintenance.service.description': 'Description of Services',
+  'maintenance.service.observation': 'Observation',
+  'maintenance.order.request.aprove':
+    'Requires Approval of the Designated Area?',
+  'maintenance.schedule.update.occurrence': 'Occurrence',
+  'maintenance.schedule.update.confirm.content':
+    'Do you really want to change the date?',
+  'maintenance.schedule.tooltip.title': 'MAINTENANCE schedule DATA #',
+  'maintenance.schedule.tooltip.service': 'Service',
+  'maintenance.schedule.tooltip.sector': 'Sector',
+  'maintenance.schedule.tooltip.user': 'User',
+  'maintenance.schedule.tooltip.start': 'Start',
+  'maintenance.schedule.tooltip.end': 'End',
+  'maintenance.schedule.tooltip.status': 'Status',
+  'maintenance.schedule.subtitle.title':
+    'Subtitle Status of Maintenance Schedules',
+  'maintenance.schedule.subtitle.waiting':
+    'Waiting for Approval of the Schedule',
+  'maintenance.schedule.subtitle.scheduled': 'Scheduled Maintenance',
+  'maintenance.schedule.subtitle.notApproved': 'Maintenance Not Approved',
+  'maintenance.schedule.subtitle.started': 'Maintenance Started',
+  'maintenance.schedule.subtitle.scheduled.requests': 'Scheduled Requests',
+  'maintenance.schedule.toolbar.zoom.out': 'Zoom out',
+  'maintenance.schedule.toolbar.zoom.reset': 'Zoom reset',
+  'maintenance.schedule.toolbar.zoom.in': 'Zoom in',
+  'maintenance.schedule.toolbar.prev.month': 'Previous month',
+  'maintenance.schedule.toolbar.prev.day': 'Previous day',
+  'maintenance.schedule.toolbar.next.day': 'Next day',
+  'maintenance.schedule.toolbar.next.month': 'Next month',
+  'maintenance.schedule.finalize.title': 'Finalize schedule',
+  'maintenance.schedule.insert.corrective.title':
+    'Insert maintenance corrective service',
+  'maintenance.schedule.finalize.prompt':
+    'Enter a date to finalize the selected schedule:',
+  'maintenance.schedule.insert.corrective': 'Want to insert a ',
+  'maintenance.schedule.corrective': 'corrective service',
+  'maintenance.schedule.toolbar.force.refresh': 'Force refresh',
+  'maintenance.schedule.toolbar.recurrent': 'Recurrent Schedule',
+  'maintenance.schedule.recurrent.title': 'Recurrent Schedule',
+  'maintenance.service.start.hour': 'Start Hour',
+  'maintenance.service.duration': 'Duration',
+  'maintenance.service.observation.placeholder': 'Enter a observation',
+  'maintenance.service.recurrence': 'Recurrence days',
+  'maintenance.schedule.status.title': 'Storing maintenance schedule...',
+  'maintenance.schedule.recurrent.confirm.title': 'Confirm Recurrent Schedule',
+  'maintenance.schedule.recurrent.confirm.content.question':
+    'Do you really want to create a recurrent schedule?',
+  'maintenance.schedule.recurrent.confirm.content.selected.days':
+    'selected days',
+  'maintenance.schedule.validator.error.duplicate':
+    'There is already a schedule for this equipment in this date',
+  'maintenance.schedule.alert.title': 'Maintenance schedule alert',
+  'maintenance.schedule.alert.msg1': 'Maintenance of the equipment',
+  'maintenance.schedule.alert.msg2': 'is scheduled for the period from',
+  'maintenance.schedule.alert.msg3': 'to',
+  'maintenance.schedule.alert.msg4': 'for the maintenance service',
+  'maintenance.schedule.placeholder.selectService': 'Select the service',
+}

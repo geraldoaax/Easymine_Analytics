@@ -1,0 +1,22 @@
+export default {
+  'destiny-grouping.add.title': 'Add Destination Grouping',
+  'destiny-grouping.title': 'Destination Grouping',
+  'destiny-grouping.edit.title': 'Edit Destination Grouping',
+  'destiny-grouping.label.tipoProducao': 'Cost Center',
+  'destiny-grouping.label.setor': 'Sector',
+  'destiny-grouping.label.Descricao': 'Description',
+  'destiny-grouping.label.codInt': 'Integration Code',
+  'destiny-grouping.label.ativo': 'Active',
+  'destiny-grouping.Description.validation': 'Please enter the description',
+  'destiny-grouping.Sigla.validation': 'Please enter the integration code',
+  'destinyGrouping.validation': 'Please select the Destination Grouping',
+  'destiny-grouping.edit.success': 'Destination Grouping edited successfully!',
+  'destiny-grouping.add.success': 'Destination Grouping added successfully!',
+  'destiny-grouping.add.error': 'Error adding Destination Grouping!',
+  'destiny-grouping.edit.error': 'Error editing Destination Grouping!',
+  'destiny-grouping.edit.success': 'Destination Grouping edited successfully!',
+  'destiny-grouping.code.validation': 'Please enter the integration code',
+  'destiny-grouping.open.modal': 'Select Cost Centers/Classification',
+  'destiny-grouping.edit.validation.link':
+    'Cannot complete deactivation. There is a destination associated with this grouping!',
+}

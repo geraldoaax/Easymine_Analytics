@@ -1,0 +1,81 @@
+@media print {
+  .printPage {
+    width: 100%;
+    height: 100%;
+    page-break-after: always;
+    background-image: none !important;
+    break-after: page;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
+
+@page {
+  padding: 0;
+  background-image: none !important;
+  size: A4 landscape;
+}
+
+.printPage {
+  display: flex;
+  flex-direction: column;
+  width: 1123px;
+  height: 100%;
+  padding: 25px 15px;
+  border-top: 1px solid #6d6a6aa4;
+}
+
+.pageContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  color: #000;
+}
+
+.title {
+  color: #000;
+}
+
+.easymineLogo,
+.clientLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 165px;
+  height: 80px;
+}
+
+.logoImage {
+  width: 165px;
+  object-fit: cover;
+}
+
+.datesInfo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  color: #000;
+  border-bottom: 1px solid #6d6a6aa4;
+}

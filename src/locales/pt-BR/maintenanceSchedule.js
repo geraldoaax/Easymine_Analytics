@@ -1,0 +1,75 @@
+export default {
+  'maintenance.schedule.title': 'Programações de Manutenção',
+  'maintenance.schedule.delete.title': 'Excluir Programação',
+  'maintenance.schedule.initialize.title': 'Iniciar Programação',
+  'maintenance.schedule.toolbar.schedule': 'Programação',
+  'maintenance.schedule.toolbar.print': 'Imprimir',
+  'maintenance.schedule.toolbar.update': 'Atualizar',
+  'maintenance.schedule.toolbar.centralize': 'Centralizar',
+  'maintenance.schedule.placeholder.initialize.date':
+    'Informe uma data para iniciar a programação selecionada :',
+  'maintenance.schedule.placeholder.delete.date':
+    'Informe uma data para excluir a programação selecionada :',
+  'maintenance.tag.service': 'Serviços de Manutenção',
+  'maintenance.service.start': 'Inicio Previsto',
+  'maintenance.service.end': 'Fim Previsto',
+  'maintenance.service.description': 'Descrição dos Serviços',
+  'maintenance.service.observation': 'Observação',
+  'maintenance.order.request.aprove': 'Requer Aprovação da Área Designada?',
+  'maintenance.schedule.update.occurrence': 'Ocorrência',
+  'maintenance.schedule.update.confirm.title': 'Confirmar alteração de datas',
+  'maintenance.schedule.update.confirm.content':
+    'Deseja realmente alterar a data?',
+  'maintenance.schedule.tooltip.title': 'DADOS DA PROGRAMAÇÃO DE MANUTENÇÃO #',
+  'maintenance.schedule.tooltip.service': 'Serviço',
+  'maintenance.schedule.tooltip.sector': 'Setor',
+  'maintenance.schedule.tooltip.user': 'Usuário',
+  'maintenance.schedule.tooltip.start': 'Início',
+  'maintenance.schedule.tooltip.end': 'Termino',
+  'maintenance.schedule.tooltip.status': 'Status',
+  'maintenance.schedule.subtitle.title':
+    'Legenda Status das Programações de Manutenção',
+  'maintenance.schedule.subtitle.waiting':
+    'Aguardando Aprovação da Programação',
+  'maintenance.schedule.subtitle.scheduled': 'Manutenção Programada',
+  'maintenance.schedule.subtitle.notApproved': 'Manutenção Não Aprovada',
+  'maintenance.schedule.subtitle.started': 'Manutenção Iniciada',
+  'maintenance.schedule.subtitle.scheduled.requests':
+    'Solicitações Programadas',
+  'maintenance.schedule.toolbar.zoom.out': 'Diminuir zoom',
+  'maintenance.schedule.toolbar.zoom.reset': 'Centralizar zoom',
+  'maintenance.schedule.toolbar.zoom.in': 'Aumentar zoom',
+  'maintenance.schedule.toolbar.prev.month': 'Mês anterior',
+  'maintenance.schedule.toolbar.prev.day': 'Dia anterior',
+  'maintenance.schedule.toolbar.next.day': 'Próximo dia',
+  'maintenance.schedule.toolbar.next.month': 'Próximo mês',
+  'maintenance.schedule.finalize.title': 'Finalizar Programação',
+  'maintenance.schedule.insert.corrective.title':
+    'Inserir Serviço de Manutenção Corretiva',
+  'maintenance.schedule.finalize.prompt':
+    'Informe uma data para finalizar a programação selecionada :',
+  'maintenance.schedule.insert.corrective': 'Deseja inserir um serviço de ',
+  'maintenance.schedule.corrective': 'manutenção corretiva',
+  'maintenance.schedule.toolbar.force.refresh': 'Forçar atualização',
+  'maintenance.schedule.toolbar.recurrent': 'Programação recorrente',
+  'maintenance.schedule.recurrent.title':
+    'Programação de manutenção recorrente',
+  'maintenance.service.start.hour': 'Hora Início',
+  'maintenance.service.duration': 'Tempo Manutenção',
+  'maintenance.service.observation.placeholder': 'Informe uma descrição...',
+  'maintenance.service.recurrence': 'Dias recorrência',
+  'maintenance.schedule.status.title': 'Salvando programações...',
+  'maintenance.schedule.recurrent.confirm.title': 'Gerar Programação',
+  'maintenance.schedule.recurrent.confirm.content.question':
+    'Deseja realmente gerar a programação de manutenção?',
+  'maintenance.schedule.recurrent.confirm.content.selected.days':
+    'dia(s) selecionado(s)',
+  'maintenance.schedule.validator.error.duplicate':
+    'Erro ao inserir manutenções programadas, já existe uma manutenção programada para este equipamento neste período',
+  'maintenance.schedule.alert.title': 'Alerta de Manutenção programada',
+  'maintenance.schedule.alert.msg1': 'Manutenção do equipamento',
+  'maintenance.schedule.alert.msg2': 'está programada para período de',
+  'maintenance.schedule.alert.msg3': 'até',
+  'maintenance.schedule.alert.msg4': 'para o serviço de manutenção',
+  'maintenance.schedule.placeholder.selectService': 'Selecione o serviço',
+}

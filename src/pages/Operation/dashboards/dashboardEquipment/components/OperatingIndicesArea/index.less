@@ -1,0 +1,42 @@
+@import '~antd/../../src/variables.less';
+
+.container {
+  .filter {
+    display: flex;
+    justify-content: space-between;
+
+    :global(.ant-form-item) {
+      margin-bottom: 0;
+    }
+
+    & > form{
+      min-width: 220px;
+    }
+  }
+  .charts {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    column-gap: 16px;
+
+    @media screen and (max-width: @screen-sm) {
+      grid-template-columns: 1fr;
+    }
+
+    .liquidCharts {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      height: 100%;
+
+      @media screen and (max-width: @screen-sm) {
+        flex-direction: row;
+      }
+
+      .liquidChartItem {
+        // width: 120px;
+        // height: 120px;
+      }
+    }
+  }
+}

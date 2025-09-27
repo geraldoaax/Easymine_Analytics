@@ -1,0 +1,43 @@
+@import '~antd/../../src/variables.less';
+
+.cardgroup {
+  width: 100%;
+  display: inline-flex;
+  gap: 32px;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  @media screen and (max-width: @screen-sm) {
+    flex-direction: column;
+  }
+}
+
+.cardcontent {
+  width: 30%;
+  max-width: 300px;
+  background: linear-gradient(163deg, #7b5bfb 0%, #633ff4 100%);
+  border-radius: 12px;
+  padding: 24px;
+
+  @media screen and (max-width: @screen-sm) {
+    width: 100%;
+  }
+
+  p {
+    color: #fff;
+    font-weight: bold;
+    margin: 0;
+  }
+  h4 {
+    color: #fff;
+    font-size: 24px;
+    line-height: 24px;
+    margin: 8px 0;
+  }
+  span {
+    color: #fff;
+    font-size: 64px;
+    line-height: 64px;
+    font-weight: bold;
+  }
+}

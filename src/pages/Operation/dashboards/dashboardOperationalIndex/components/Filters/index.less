@@ -1,0 +1,65 @@
+@import '~antd/../../src/variables.less';
+@input-base-height: 35px;
+@input-base-border-radius: 8px;
+
+.filtersContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.datePicker {
+  border-radius: 8px;
+}
+
+.select {
+  :global(.ant-select-selector) {
+    border-radius: 8px !important;
+  }
+}
+
+.searchButton {
+  display: inline-flex;
+  flex-direction: row-reverse;
+  gap: 8px;
+  align-items: center;
+  height: @input-base-height;
+
+  margin-top: 27px;
+
+  color: @gray;
+  background-color: @bgSubPrimaryColor;
+  border-color: @bgSubPrimaryColor;
+  border-radius: @input-base-border-radius / 2;
+}
+
+.optionalFiltersRow {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.resetButton {
+  font-size: 16px;
+  text-decoration: underline;
+}
+
+.formItem {
+  width: 225px;
+  margin-bottom: 10px;
+}
+
+.formRow {
+  gap: 20px;
+  padding: 15px 10px 10px 10px;
+  border: #7a85a1 solid 1px;
+  border-radius: 8px;
+}
+
+.formRowLabel {
+  position: relative;
+  bottom: -10px;
+  left: 15px;
+  padding: 0 5px;
+  background-color: #232333;
+}

@@ -1,0 +1,16 @@
+export default {
+  'button.Update': 'Atualizar',
+  'button.Updating': 'Atualizando',
+  'button.search.placeholder': 'Pesquisar',
+  'button.ok': 'OK',
+  'button.include': 'Incluir',
+  'button.export.xls.tooltip': 'Exporta os dados para planilha de excel.',
+  'button.export.pdf.tooltip': 'Exporta o dashboard para um arquivo de PDF.',
+  'button.history.deleted': 'Histórico de Exclusão',
+  'button.alloc.all': 'Alocar Todos',
+  'button.add': 'Adicionar',
+  'button.destinate': 'Destinar',
+  'button.programming': 'Programação',
+  'button.destinate.machine': 'Destinar Máquina',
+  'button.deallocate.machine': 'Desalocar Máquina',
+}

@@ -1,0 +1,67 @@
+@import '~antd/../../src/variables.less';
+@input-base-height: 35px;
+@input-base-border-radius: 8px;
+
+.filtersContainer {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.searchButton {
+  display: inline-flex;
+  flex-direction: row-reverse;
+  gap: 8px;
+  align-items: center;
+  height: @input-base-height;
+
+  margin-top: 27px;
+
+  color: @gray;
+  background-color: @bgSubPrimaryColor;
+  border-color: @bgSubPrimaryColor;
+  border-radius: @input-base-border-radius / 2;
+}
+
+.resetButton {
+  display: flex;
+  justify-content: flex-end;
+
+  a {
+    font-size: 16px;
+    text-decoration: underline;
+  }
+}
+
+.row {
+  :global(.ant-select-selector) {
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
+    min-height: @input-base-height !important;
+    background-color: @bgPrimaryColor !important;
+    border-radius: @input-base-border-radius !important;
+  }
+  :global(.ant-select-selection-overflow) {
+    flex-wrap: nowrap;
+    overflow: hidden;
+    // padding-left: 8px;
+  }
+  :global(.anticon) {
+    color: @blue;
+  }
+  :global(.ant-btn) {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    gap: 8px;
+    align-items: center;
+    height: @input-base-height;
+
+    margin-top: 28px;
+
+    color: @gray;
+    background-color: @bgSubPrimaryColor;
+    border-color: @bgSubPrimaryColor;
+    border-radius: @input-base-border-radius / 2;
+  }
+}

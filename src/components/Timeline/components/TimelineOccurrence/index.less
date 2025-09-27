@@ -1,0 +1,65 @@
+@import '~antd/../../src/variables.less';
+
+.buttonContainer {
+  position: fixed;
+  bottom: 15px;
+  display: flex;
+  justify-content: flex-start;
+  width: 300px;
+  margin-top: 20px;
+
+  .buttonStyle {
+    width: 100%;
+  }
+}
+
+.timelineItem {
+  cursor: pointer;
+
+  &:hover {
+    background-color: fade(@dark, 10);
+  }
+}
+
+.InfiniteContainer {
+  height: 80vh;
+  padding: 8px 24px;
+  overflow: auto;
+}
+
+.LoadingContainer {
+  position: absolute;
+  bottom: 40px;
+  width: 100%;
+  text-align: center;
+}
+
+.LoadingDrawerContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding-top: 200px;
+}
+
+.buttonNewOccurrence {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.element::-webkit-scrollbar {
+  display: none;
+}
+
+.demoInfiniteContainer {
+  overflow: auto;
+  padding: 8px 24px;
+  height: 80vh;
+}
+
+.demoloadingcontainer {
+  position: absolute;
+  bottom: 40px;
+  width: 100%;
+  text-align: center;
+}

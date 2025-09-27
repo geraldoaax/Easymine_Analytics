@@ -1,0 +1,22 @@
+export default {
+  'component.globalHeader.search': 'Búsqueda',
+  'component.globalHeader.search.example1': 'Ejemplo de búsqueda 1',
+  'component.globalHeader.search.example2': 'Ejemplo de búsqueda 2',
+  'component.globalHeader.search.example3': 'Ejemplo de búsqueda 3',
+  'component.globalHeader.help': 'Ayuda',
+  'component.globalHeader.notification': 'Notificación',
+  'component.globalHeader.notification.empty':
+    'Has visto todas las notificaciones.',
+  'component.globalHeader.message': 'Mensaje',
+  'component.globalHeader.message.empty': 'Has visto todos los mensajes.',
+  'component.globalHeader.event': 'Evento',
+  'component.globalHeader.event.empty': 'Has visto todos los eventos.',
+  'component.noticeIcon.clear': 'Limpio',
+  'component.noticeIcon.cleared': 'Limpio',
+  'component.noticeIcon.empty': 'No Notificaciones',
+  'component.noticeIcon.loaded': 'Cargado',
+  'component.noticeIcon.view-more': 'Vea mas',
+  'component.socket.view-status-connected': 'Conectado en tiempo real',
+  'component.socket.view-status-disconnected': 'Desconectado en tiempo real',
+  'component.tooltip.automaticUpdate': 'Actualización Automática',
+}

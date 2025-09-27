@@ -1,0 +1,22 @@
+export default {
+  'source-grouping.add.title': 'Add Source Grouping',
+  'source-grouping.title': 'Source Grouping',
+  'source-grouping.edit.title': 'Edit Source Grouping',
+  'source-grouping.label.tipoProducao': 'Cost Center',
+  'source-grouping.label.setor': 'Sector',
+  'source-grouping.label.Descricao': 'Description',
+  'source-grouping.label.codInt': 'Integration Code',
+  'source-grouping.label.ativo': 'Active',
+  'source-grouping.Description.validation': 'Please enter the description',
+  'source-grouping.Sigla.validation': 'Please enter the integration code',
+  'sourceGrouping.validation': 'Please select the Source Grouping',
+  'source-grouping.edit.success': 'Source Grouping edited successfully!',
+  'source-grouping.add.success': 'Source Grouping added successfully!',
+  'source-grouping.add.error': 'Error adding Source Grouping!',
+  'source-grouping.edit.error': 'Error editing Source Grouping!',
+  'source-grouping.edit.success': 'Source Grouping edited successfully!',
+  'source-grouping.code.validation': 'Please enter the integration code',
+  'source-grouping.open.modal': 'Select Cost Centers/Classification',
+  'source-grouping.edit.validation.link':
+    'Cannot complete deactivation. There is a source associated with this grouping!',
+}

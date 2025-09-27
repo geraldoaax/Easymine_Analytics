@@ -1,0 +1,42 @@
+@import '~antd/../../src/variables.less';
+
+.formContent {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+
+  :global(.ant-form-item) {
+    flex: 1;
+    min-width: 145px;
+    margin-bottom: 16px;
+  }
+
+  :global(.ant-picker) {
+    width: 100%;
+  }
+}
+
+.resetButton {
+  display: flex;
+  justify-content: flex-end;
+
+  a {
+    font-size: 16px;
+    text-decoration: underline;
+  }
+}
+
+.selectSector {
+  :global(.ant-select-selection-item) {
+    border-radius: 8px !important;
+  }
+  :global(.ant-select-selector) {
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
+    min-height: 35px !important;
+    background-color: @bgPrimaryColor !important;
+    border-radius: 8px !important;
+  }
+}

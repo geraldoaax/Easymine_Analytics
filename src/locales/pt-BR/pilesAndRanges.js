@@ -1,0 +1,82 @@
+export default {
+  'stack.add.title': 'Adicionar Pilha',
+  'stack.title': 'Pilhas e Ranges',
+  'stack.edit.title': 'Editar Pilha',
+  'stack.add.range.title': 'Adicionar Ranges',
+  'stack.label.tipoProducao': 'Centro de Custo',
+  'stack.label.setor': 'Setor',
+  'stack.label.pile': 'Pilha',
+  'stack.label.break': 'Quebra',
+  'stack.label.courtyard': 'Pátio',
+  'stack.label.meterMin': 'Metragem Inicial',
+  'stack.label.meterMax': 'Metragem Final',
+  'stack.label.date.start.end.placeholder': 'Data Hora Início e Fim',
+  'stack.label.status': 'Status da Pilha',
+  'stack.label.break.status': 'Status da Quebra',
+  'stack.label.ativo': 'Ativo',
+  'stack.placeholder.courtyard': 'Selecione o Pátio',
+  'stack.select.Active': 'ATIVA',
+  'stack.select.Conclude': 'CONCLUÍDA',
+
+  'stack.label.and': 'à',
+
+  'stack.label.courtyard.validation': 'Por favor, selecione o Pátio',
+  'stack.label.pile.validation': 'Por favor, insira a Pilha',
+  'stack.Description.validation': 'Por favor, insira a Descrição',
+  'sourceGrouping.validation': 'Por favor, selecione o Pilhas',
+  'sourceSubclassification.validation': 'Selecione Agrupamento de Origem',
+  'destinySubclassification.validation': 'Selecione Agrupamento de Destino',
+  'stack.edit.success': 'Pilha editada com sucesso!',
+  'stack.add.success': 'Pilha adicionado com sucesso!',
+  'stack.add.error': 'Erro ao adicionar Pilha!',
+  'stack.edit.error': 'Erro ao editar Pilha!',
+  'stack.edit.success': 'Pilha editada com sucesso!',
+
+  'source.range.add.success': 'Range adicionado com sucesso!',
+  'source.range.exist.error': 'Já existe Range nesse intervalo de datas!',
+
+  'stack.add.error.status': 'Já existe uma Pilha ATIVA',
+  'stack.edit.error.status': 'Já existe uma Pilha ATIVA',
+  'stack.description.exists': 'Já existe uma Pilha com esta descrição',
+
+  'stack.validation.minMetragem.required':
+    'Por favor, insira a Metragem Inicial!',
+  'stack.validation.minMetragem.positive':
+    'A Metragem Inicial deve ser um número maior ou igual a 0',
+  'stack.validation.maxMetragem.required':
+    'Por favor, insira a Metragem Final!',
+  'stack.validation.maxMetragem.positive':
+    'A Metragem Final deve ser um número maior ou igual a 0',
+  'stack.validation.maxMetragem.greaterThanMin':
+    'A Metragem Inicial não pode ser maior que a Metragem Final',
+
+  'stack.edit.validation.link':
+    'Não é possível concluir a desativação. Existe origem associada a esta Agrupamento!',
+  'stack.range.meter.required': 'Metragem Inicial e Final são obrigatórias',
+  'stack.range.date.required': 'Data Inicial e Final são obrigatórias',
+  'stack.range.out.parent': 'A Metragem Inicial e Final devem estar dentro do intervalo da Pilha Pai',
+  'stack.break.status.update.success': 'Status da Quebra atualizado com sucesso!',
+  'stack.range.empty': 'O range não pode estar vazio',
+  'stack.range.overlap': 'O range se sobrepõe a outro existente ou está fora do range do pátio',
+  'stack.range.overlap.date': 'As datas do range se sobrepõem a outro existente ou é menor que a pilha pai',
+  'stack.exist.one': 'Somente um range pode ser adicionado por pilha',
+  'stack.range.overlap.parent.date.start': 'A data inicial é menor que o início da pilha pai',
+  'stack.range.overlap.parent.date.end': 'A data final é maior que o fim da pilha pai',
+  'stack.range.status.required': 'Por favor, selecione o status do range',
+  'stack.range.startDate.before.parent': 'A data de início da quebra deve ser posterior à data de fim da pilha pai',
+  'stack.range.break.description.required': 'Por favor, insira a descrição da quebra',
+  'stack.update.error.status': 'Não foi possível atualizar o status da pilha! Já existe uma pilha ativa',
+  'stack.metragem.exists': 'Já existe uma pilha com esta metragem!',
+  'stack.metragem.overlap': 'A metragem se sobrepõe a outra existente!',
+  'stack.metragem.overlap.parent': 'A metragem sobrepõe a pilha pai!',
+  'stack.metragem.overlap.courtyard': 'A metragem se sobrepõe a metragem do pátio!',
+  'stack.range.exists': 'Já existe um range com estas datas!',
+  'stack.update.success': 'Pilha atualizada com sucesso!',
+  'stack.range.startDate.after.endDate': 'A data de início deve ser posterior à data de término',
+  'source.range.out.breaks.error': 'As quebras não podem estar fora do intervalo da pilha',
+  'stack.range.parent.required': 'Por favor, selecione a pilha pai',
+  'stack.range.confirm.title': 'Confirmação de Conclusão',
+  'stack.range.confirm.content': 'Ao concluir a pilha, não será possível alterar o status da pilha ou a vigência novamente. Deseja continuar?',
+  'stack.range.confirm.break.content': 'Ao concluir a quebra, não será possível alterar o status da quebra ou a vigência novamente. Deseja continuar?',
+  'stack.error.closing.ranges.data.start.before.now': 'Não é possível concluir a pilha, pois a data de início é posterior à data atual'
+}

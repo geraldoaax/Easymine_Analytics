@@ -1,0 +1,40 @@
+export default {
+    'beaks': 'Boquillas',
+    'beaks.title': 'Boquillas',
+    'beaks.add.title': 'Agregar boquilla',
+    'beaks.edit.title': 'Editar boquilla',
+
+    'beaks.add.success': 'Boquilla agregado exitosamente.',
+    'beaks.add.error': 'Error al agregar boquilla.',
+    'beaks.update.success': 'Boquilla cambiada con éxito.',
+    'beaks.update.error': 'Error al editar boquilla.',
+
+    'beaks.error.not.found': 'Boquilla no encontrado',
+    'beaks.error.compartment.not.found': 'Compartimento no encontrado.',
+    'beaks.error.compartment.is.inactive': 'El compartimento seleccionado está inactivo.',
+    'beaks.error.bomb.not.found': 'Bomba no encontrada.',
+    'beaks.error.bomb.is.inactive': 'La bomba seleccionada está inactiva.',
+    'beaks.error.record.not.found': 'Registro no encontrado.',
+    'beaks.error.bomb.already.linked': 'Esta bomba ya está vinculada a otro tanque.',
+
+    'beaks.supply.point.validation': 'La ubicación del suministro no puede estar vacía.',
+    'beaks.tank.validation': 'El tanque no puede estar vacío.',
+    'beaks.compartments.validation': 'El compartimento no puede estar vacío.',
+    'beaks.material.validation': 'El material no puede estar vacío.',
+    'beaks.bomb.validation': 'La bomba no puede estar vacía.',
+    'beaks.description.validation': 'La descripción no puede estar vacía.',
+    'beaks.description.validation.unique': 'La descripción debe ser única.',
+    'beaks.active.validation': 'Activo no puede estar vacío.',
+
+    'supplyPoint.select.placeholder': 'Seleccionar una publicación',
+    'tank.select.placeholder': 'Seleccione un tanque',
+    'compartment.select.placeholder': 'Seleccione un compartimento',
+    'material.select.placeholder': 'Seleccione un material',
+    'description.input.placeholder': 'Ingrese una descripción',
+    'bomb.select.placeholder': 'Seleccionar una bomba',
+    'active.select.placeholder': 'Seleccionar (Sí / No)',
+    'beaks.select.compartment.to.view.material': 'Seleccione un compartimento para ver el material vinculado.',
+    'beaks.error.already.exist.a.beak.for.this.train': 'Ya existe una boquilla para este tren',
+
+    'idioma': 'pt-br',
+}

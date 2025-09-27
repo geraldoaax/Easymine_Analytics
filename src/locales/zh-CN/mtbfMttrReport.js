@@ -1,0 +1,16 @@
+export default {
+  'report.title.mtbfMttrReport': '故障间隔时间 - 修复时间报告',
+  'report.title.export.mtbfMttrReport': 'Report MTBF-MTTR',
+  'field.mtbfMttrReport.tag': '标签',
+  'field.mtbfMttrReport.classification': '设备分类',
+  'field.mtbfMttrReport.type': '类型',
+  'field.mtbfMttrReport.hourHC': '日历时间',
+  'field.mtbfMttrReport.hour': '工作小时数',
+  'field.mtbfMttrReport.hourHMC': '修正性维护小时数',
+  'field.mtbfMttrReport.quantityHMC': '修正性维护小时数总计',
+  'field.mtbfMttrReport.mtbf': '故障间隔时间',
+  'field.mtbfMttrReport.mttr': '修复时间',
+  'field.mtbfMttrReport.equipmentSectorAcronym': '缩写',
+  'field.mtbfMttrReport.equipmentSectorDescription': '指定部门',
+  idioma: 'zh-cn',
+}

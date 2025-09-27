@@ -1,0 +1,43 @@
+export default {
+  'compartmentsFuel': 'Compartments',
+  'compartmentsFuel.title': 'Compartments',
+  'compartmentsFuel.add.title': 'Add Compartments',
+  'compartmentsFuel.edit.title': 'Edit Compartments',
+
+  'compartmentsFuel.add.success': 'Compartment added successfully.',
+  'compartmentsFuel.add.error': 'Error adding Compartment.',
+  'compartmentsFuel.update.success': 'Compartment changed successfully.',
+  'compartmentsFuel.update.error': 'Error editing Compartment.',
+
+  'compartments.error.exceeding.capacity': 'The sum of the capacity entered with the linked compartments exceeds the total capacity of the tank.',
+  'compartments.error.is.not.empty': 'Unable to deactivate, there is material in the compartment.',
+  'compartments.error.tank.not.found': 'Tank not found.',
+  'compartments.error.tank.is.inactive': 'The selected tank is inactive.',
+  'compartments.error.material.not.found': 'Material not found.',
+  'compartments.error.material.is.inactive': 'The selected material is inactive.',
+  'compartments.error.record.not.found': 'Registration not found.',
+  'compartments.error.capacity.less.than.current.stock': 'The capacity cannot be less than the current stock quantity.',
+
+  'compartmentsFuel.supply.point.validation': 'Supply Location cannot be empty.',
+  'compartmentsFuel.tank.validation': 'Tank cannot be empty.',
+  'compartmentsFuel.material.validation': 'Material cannot be empty.',
+  'compartmentsFuel.description.validation': 'Description cannot be empty.',
+  'compartmentsFuel.description.validation.unique': 'Description must be unique.',
+  'compartmentsFuel.capacity.validation': 'Capacity cannot be empty.',
+  'compartmentsFuel.capacity.greater.validation': 'Invalid Capacity.',
+  'compartmentsFuel.active.validation': 'Active cannot be empty.',
+
+  'current.stock': 'Current inventory',
+  'supplyPoint.select.placeholder': 'Select a supply point',
+  'tank.select.placeholder': 'Select a tank',
+  'material.select.placeholder': 'Select a material',
+  'description.input.placeholder': 'Enter a description',
+  'active.select.placeholder': 'Select (Yes / No)',
+  'capacity.input.placeholder': 'Inform the capacity',
+  'linked.compartments': 'Linked compartments',
+  'select.tank.to.view.linked.compartments': 'Select a tank to view linked compartments.',
+  'compartments.error.linked.tank.is.inative': 'Unable to activate, linked tank is inactive',
+  'tank.error.already.exist.a.compartment.for.this.train': 'There is already a compartment for this tank(train)',
+
+  'idioma': 'en-US',
+}

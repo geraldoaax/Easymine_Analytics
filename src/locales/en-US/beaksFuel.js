@@ -1,0 +1,40 @@
+export default {
+    'beaks': 'Beaks',
+    'beaks.title': 'Beaks',
+    'beaks.add.title': 'Add Beak',
+    'beaks.edit.title': 'Update Beak',
+
+    'beaks.add.success': 'Beak successfully added.',
+    'beaks.add.error': 'Error adding Beak.',
+    'beaks.update.success': 'Beak changed successfully.',
+    'beaks.update.error': 'Error editing Beak.',
+
+    'beaks.error.not.found': 'Beak not found',
+    'beaks.error.compartment.not.found': 'Compartment not found.',
+    'beaks.error.compartment.is.inactive': 'The selected compartment is inactive.',
+    'beaks.error.bomb.not.found': 'Bomb not found.',
+    'beaks.error.bomb.is.inactive': 'The selected bomb is inactive.',
+    'beaks.error.record.not.found': 'Record not found.',
+    'beaks.error.bomb.already.linked': 'This bomb is already linked to another tank.',
+
+    'beaks.supply.point.validation': 'Supply point cannot be empty.',
+    'beaks.tank.validation': 'Tank cannot be empty.',
+    'beaks.compartments.validation': 'Compartment cannot be empty.',
+    'beaks.material.validation': 'Material cannot be empty.',
+    'beaks.bomb.validation': 'Bomb cannot be empty.',
+    'beaks.description.validation': 'Description cannot be empty.',
+    'beaks.description.validation.unique': 'Description must be unique.',
+    'beaks.active.validation': 'Active cannot be empty.',
+
+    'supplyPoint.select.placeholder': 'Select a post',
+    'tank.select.placeholder': 'Select a tank',
+    'compartment.select.placeholder': 'Select a compartment',
+    'material.select.placeholder': 'Select a material',
+    'description.input.placeholder': 'Enter a description',
+    'bomb.select.placeholder': 'Select a bomb',
+    'active.select.placeholder': 'Select (Yes / No)',
+    'beaks.select.compartment.to.view.material': 'Select a compartment to view the linked material.',
+    'beaks.error.already.exist.a.beak.for.this.train': 'A beak already exists for this train',
+
+    'idioma': 'en-us',
+}

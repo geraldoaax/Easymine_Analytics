@@ -1,0 +1,20 @@
+export default {
+  'map.track.notification.accepted': '轨迹已关联',
+  'map.track.notification.accepted.description': '轨迹已成功关联到起点和终点。',
+  'map.track.notification.error.accept': '关联轨迹时出错',
+  'map.track.notification.error.accept.description':
+    '将轨迹关联到起点和终点时发生错误。',
+  'map.track.notification.recused': '轨迹已拒绝',
+  'map.track.notification.recused.description': '轨迹已成功拒绝。',
+  'map.track.notification.error.recuse': '拒绝轨迹时出错',
+  'map.track.notification.error.recuse.description': '拒绝轨迹时发生错误。',
+  'map.track.button.accept-reject-others': '接受并拒绝其他',
+  'map.track.button.reject': '拒绝',
+  'map.track.button.reject-all': '拒绝所有',
+  'map.track.button.cancel': '取消',
+  'map.track.button.accept': '接受',
+  'map.track.info.associated': '该起点-终点已经有一个轨迹关联。',
+  'map.track.info.new': '有 ${0} 个新的轨迹选项可供选择。',
+  'map.track.info.question': '是否将此轨迹分配到此起点和终点？',
+  'map.track.available': '可供选择的轨迹',
+}

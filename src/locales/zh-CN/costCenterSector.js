@@ -1,0 +1,17 @@
+export default {
+  'costCenter-sector.add.title': '添加成本中心的部门',
+  'costCenter-sector.title': '成本中心的部门',
+  'costCenter-sector.edit.title': '编辑成本中心的部门',
+  'costCenter-sector.label.Descricao': '描述',
+  'costCenter-sector.label.sigla': '简称',
+  'costCenter-sector.label.CentroCustoEmpresa': '成本中心',
+  'costCenter-sector.label.Input': '输入',
+  'costCenter-sector.label.ativo': '激活',
+  'centerCost-sector.aprovarEmergencial': '需要紧急申请审批',
+  'costCenter-sector.Sigla.validation': '请输入简称',
+  'costCenter-sector.Description.validation': '请输入描述',
+  'costCenter-sector.edit.success': '成本中心的部门成功编辑!',
+  'costCenter-sector.add.success': '成功添加成本中心的部门!',
+  'costCenter-sector.edit.error': '编辑成本中心的部门时出错!',
+  'costCenter-sector.add.error': '添加成本中心的部门时出错!',
+}

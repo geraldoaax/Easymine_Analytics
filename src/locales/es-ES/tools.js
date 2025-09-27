@@ -1,0 +1,15 @@
+export default {
+  'tools.tracksimulation.title': 'Simulación de seguimiento',
+  'tools.tracksimulation.filter.title': 'Filtros',
+  'track.simulation.speed': 'Velocidad',
+  'track.simulation.duration': 'Duración',
+  'track.simulation.observation': 'Observación',
+  'track.simulation.actions': 'Acciones',
+  'track.simulation.tipping': 'Bascula',
+  'track.simulation.duration.validation': 'La duración es obligatoria cuando la velocidad es 0',
+  'track.simulation.speed.validation': 'La velocidad es obligatoria',
+  'tools.tracksimulation.warn.speed.zero': 'No se puede cambiar la posición de un elemento con velocidad 0',
+  'tools.external.functionality.alert.offline.msg': 'La funcionalidad está recibiendo datos en este momento',
+  "tools.external.functionality.alert.not.respond.msg": 'La funcionalidad no está respondiendo',
+  'tools.external.functionality.weight.scale': 'Balanza externa',
+}

@@ -1,0 +1,15 @@
+export default {
+  'apikey.title': 'Chave API',
+  'apikey.disable.confirm.title': 'Destivar chave',
+  'apikey.disable.confirm.message': 'Deseja desativar a chave?',
+  'apikey.add.title': 'Gerar nova chave',
+  'apikey.generate': 'Gerar chave',
+  'apikey.disabled.success': 'Chave desativada com sucesso',
+  'apikey.disabled.no.lines.affected': 'Nenhuma linha afetada',
+  'apikey.limit.exceeded': 'Limite de chaves excedido, desative uma chave para adicionar uma nova',
+  'apikey.show.title': 'Chave gerada com sucesso',
+  'apikey.alert.keep.key': 'Copie e guarde sua chave, por motivos de segurança ela será apagada ao fechar essa janela',
+  'apikey.keep.confirm.title': 'Confirmação de copia da chave',
+  'apikey.keep.confirm.message': 'Confirme que sua chave já foi copiada e guardada. Não será possível recupera-la pelo sistema.',
+  'apikey.default.description': 'Chave de acesso gerada em',
+}

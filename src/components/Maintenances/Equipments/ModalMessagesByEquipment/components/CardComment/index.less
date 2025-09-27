@@ -1,0 +1,34 @@
+@import '~antd/../../src/variables.less';
+
+.messageContainer {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 10px 1px 10px;
+  background-color: fade(@dark, 20);
+  border-radius: 10px;
+
+  .avatarContainer {
+    display: flex;
+  }
+
+  .avatar {
+    margin-right: 10px;
+    border-radius: 50px;
+  }
+
+  .cardContent {
+    flex-wrap: wrap;
+    max-width: 250px;
+
+    .messageStatusContainer {
+      display: flex;
+      align-items: baseline;
+      justify-content: flex-end;
+      width: 100%;
+
+      img {
+        margin-left: 10px;
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+export default {
+  'relayScale.title': 'Escala de Revezamento',
+  'relayScale.title.ValidityOfShift': 'Turno Vigência',
+  'relayScale.add.title': 'Cadastro da Escala de Revezamento',
+  'relayScale.title.setUpRelayScale': 'Montar Escala de Revezamento',
+
+  'relayScale.add.success': 'Escala de Revezamento salva com sucesso',  
+  'relayScale.label.relayScaleTableEdition': 'Tabela Escala de Revezamento',
+
+  'relayScale.label.selectValidityOfShiftForScale': 'Selecione o turno de vigência',
+  'relayScale.label.informRelayScaleCycle': 'Quantidade de ciclos da escala (em dias)',
+  'relayScale.label.validity.period': 'Período da vigência:',
+  'relayScale.label.shifts': 'Turnos',
+  'relayScale.label.scale.days': 'Dias da escala',
+  'relayScale.label.to.clean': 'LIMPAR',
+
+  'relayScale.selectValidityOfShiftForScale.validation': 'Por favor, selecione o turno de vigência para montar a escala',
+  'relayScale.informRelayScaleCycle.validation': 'Por favor, informe o ciclo da escala de revezamento (em dias)',
+  'relayScale.relayScaleTableEdition.validation': 'Por favor, informe todos os dados para finalizar o cadastro',
+  'relayScaleTable.add.warning': 'Por favor, informe todos os dados para finalizar o cadastro',
+  'relayScale.add.error': 'Por favor, verifique os dados e tente novamente',
+  'relayScale.fieldRelayScaleCycle.validation': 'Este campo é obrigatório',
+  'relayScale.no.shifts.for.this.period': 'Não existem turnos para a vigência selecionada',
+
+  'relayScale.already.exists.scale': 'Já existe uma escala definida para esta vigência',
+  'relayScale.current.scale.will.be.deleted': 'Se você continuar a escala atual será excluída.',
+  'relayScale.want.to.continue': 'Deseja continuar?',
+
+  'relayScale.label.january': 'Janeiro',
+  'relayScale.label.february': 'Fevereiro',
+  'relayScale.label.march': 'Março',
+  'relayScale.label.april': 'Abril',
+  'relayScale.label.may': 'Maio',
+  'relayScale.label.june': 'Junho',
+  'relayScale.label.july': 'Julho',
+  'relayScale.label.august': 'Agosto',
+  'relayScale.label.september': 'Setembo',
+  'relayScale.label.october': 'Outrubro',
+  'relayScale.label.november': 'Novembro',
+  'relayScale.label.december': 'Dezembro',
+}

@@ -1,0 +1,18 @@
+export default {
+  'reportOperations.title': 'Operações',
+  'reportOperations.export.title': 'Operações',
+  'reportOperations.columTable.Tag': 'Tag',
+  'reportOperations.columTable.Frota': 'Frota',
+  'reportOperations.columTable.Frente': 'Frente',
+  'reportOperations.columTable.DataHoraInício': 'Data Hora Início',
+  'reportOperations.columTable.DataHoraFim': 'Data Hora Fim',
+  'reportOperations.columTable.Horatotal': 'Hora total',
+  'reportOperations.columTable.HoraDecimal': 'Hora decimal',
+  'reportOperations.columTable.UsuárioResponsável': 'Usuário Responsável',
+  'reportOperations.columTable.UsuárioObservação': 'Usuário Observação',
+  'reportOperations.columTable.Observação': 'Observação',
+  'reportOperations.issuedOn': 'Relatório emitido em ',
+  'reportOperations.period': 'Período de: ',
+  'reportOperations.titlepdf.operations': 'Operações.pdf',
+  'reportOperations.tothe': 'à',
+}

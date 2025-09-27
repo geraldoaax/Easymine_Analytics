@@ -1,0 +1,27 @@
+@import '~antd/../../src/variables.less';
+
+.emptyChartArea {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: @bgSubPrimaryColor;
+  border-radius: 8px;
+  padding: 16px;
+
+  margin-top: 16px;
+
+  .content {
+    width: 280px;
+
+    p {
+      text-align: center;
+    }
+
+    img {
+      max-width: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+  }
+}
